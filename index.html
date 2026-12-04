@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Vídeos | Consciência Negra</title>
+    <meta name="description" content="Registros e bastidores da IV Mostra Cultural da Consciência Negra do CETI José Euclides de Miranda.">
+    <meta name="theme-color" content="#111111">
+    <link rel="shortcut icon" href="sistem/image/Emblema%20da%20Consci%C3%AAncia%20Negra.png" type="image/png">
+
+    <!-- PRÉVIA AO COMPARTILHAR (WhatsApp, Facebook, Telegram, LinkedIn...) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="CETI José Euclides de Miranda">
+    <meta property="og:title" content="Galeria de Vídeos | IV Mostra Cultural da Consciência Negra">
+    <meta property="og:description" content="Resistir para existir! Confira os vídeos e momentos da IV Mostra Cultural da Consciência Negra.">
+    <meta property="og:url" content="https://cetieuclidesdemiranda.github.io/GaleriaDeFotos/site/">
+    <meta property="og:image" content="https://cetieuclidesdemiranda.github.io/GaleriaDeFotos/site/sistem/image/galeria-videos.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Galeria de Vídeos - IV Mostra Cultural da Consciência Negra">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Galeria de Vídeos | Consciência Negra">
+    <meta name="twitter:description" content="Confira os vídeos e momentos da IV Mostra Cultural da Consciência Negra.">
+    <meta name="twitter:image" content="https://cetieuclidesdemiranda.github.io/GaleriaDeFotos/site/sistem/image/galeria-videos.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="sistem/style.css">
+</head>
+
+<body>
+
+<div class="hero-screen">
+
+    <header class="header">
+        <a href="#inicio" class="brand">
+            <span class="brand-symbol">✊🏾</span>
+            <span class="brand-text">
+                <strong>IV MOSTRA CULTURAL</strong>
+                <small>CONSCIÊNCIA NEGRA</small>
+            </span>
+        </a>
+
+        <nav class="navigation" id="navigation">
+            <a href="#inicio" class="active">Início</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#sobre">Sobre</a>
+        </nav>
+
+        <a href="#galeria" class="header-button">Ver vídeos <span>↗</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu"
+                aria-expanded="false" aria-controls="navigation" type="button">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <div class="eyebrow"><span class="eyebrow-line"></span>Memórias que merecem ser contadas</div>
+
+            <h1>Resistir para <span>existir!</span></h1>
+
+            <p class="hero-description">
+                Por trás de cada apresentação, existe uma história.
+                Por trás de cada momento, pessoas que fizeram tudo acontecer.
+                Confira os registros e os bastidores da nossa
+                IV Mostra Cultural da Consciência Negra.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#galeria" class="primary-button">Assistir aos vídeos <span>↗</span></a>
+                <span class="hero-note"><span class="orange-dot"></span>Registros do evento</span>
+            </div>
+        </div>
+
+        <div class="hero-gallery">
+            <div class="gallery-decoration"></div>
+            <div class="hero-photo photo-one"><div class="photo-label">Preparação</div></div>
+            <div class="hero-photo photo-two"><div class="photo-label">Bastidores</div></div>
+            <div class="hero-photo photo-three"><div class="photo-label">Memórias</div></div>
+            <div class="floating-note"><span>✦</span>Uma história coletiva.</div>
+        </div>
+
+        <div class="hero-bottom">
+            <span>IV Mostra Cultural</span>
+            <span>CETI José Euclides de Miranda</span>
+        </div>
+    </section>
+
+    <div class="kente" aria-hidden="true"></div>
+</div>
+
+<main>
+
+    <section class="manifesto" id="sobre">
+        <div class="manifesto-symbol" aria-hidden="true">✊🏾</div>
+        <div class="manifesto-content">
+            <h2>Não são apenas registros. <span>São histórias, cultura e memória.</span></h2>
+            <p>
+                A IV Mostra Cultural da Consciência Negra foi construída
+                por muitas mãos, ideias e pessoas. Esta galeria reúne
+                momentos que aconteceram antes, durante e por trás das apresentações.
+            </p>
+        </div>
+    </section>
+
+    <section class="videos-section" id="galeria">
+        <div class="section-heading">
+            <div>
+                <div class="eyebrow"><span class="eyebrow-line"></span>Por trás das câmeras</div>
+                <h2>Aconteceu <span>assim.</span></h2>
+                <p>Cada detalhe fez parte dessa história. Veja os momentos que marcaram nosso evento.</p>
+            </div>
+            <div class="section-count">
+                <strong id="videoCount">08</strong>
+                <span>vídeos</span>
+            </div>
+        </div>
+
+        <div class="filters" id="filters">
+            <button class="filter active" data-filter="Todos" type="button">Todos</button>
+            <button class="filter" data-filter="Apresentações" type="button">Apresentações</button>
+            <!-- Quando tiver vídeos de outras categorias, adicione aqui:
+            <button class="filter" data-filter="Bastidores" type="button">Bastidores</button> -->
+        </div>
+
+        <div class="video-grid" id="videoGrid"></div>
+    </section>
+
+    <section class="closing">
+        <div class="closing-content">
+            <span class="closing-small">Uma história que continua</span>
+            <h2>Resistir é também <span>preservar a memória.</span></h2>
+            <p>Que cada imagem e cada lembrança continuem contando aquilo que nunca deve ser esquecido.</p>
+            <a href="#inicio" class="closing-link">Voltar ao início ↑</a>
+        </div>
+        <div class="closing-decoration" aria-hidden="true">✊🏾</div>
+    </section>
+
+</main>
+
+<div class="kente" aria-hidden="true"></div>
+
+<footer class="footer">
+    <div class="footer-brand">
+        <strong>RESISTIR PARA EXISTIR!</strong>
+        <span>IV Mostra Cultural da Consciência Negra</span>
+    </div>
+    <p>CETI José Euclides de Miranda</p>
+    <span class="footer-credit">MEMÓRIAS QUE PERMANECEM.</span>
+</footer>
+
+<div class="video-modal" id="videoModal">
+    <div class="modal-content">
+        <button class="modal-close" id="modalClose" aria-label="Fechar" type="button">×</button>
+        <div class="modal-player" id="modalPlayer"></div>
+        <div class="modal-info">
+            <span id="modalCategory"></span>
+            <h3 id="modalTitle"></h3>
+            <p id="modalDescription"></p>
+        </div>
+    </div>
+</div>
+
+<script src="sistem/script.js"></script>
+</body>
+</html>
