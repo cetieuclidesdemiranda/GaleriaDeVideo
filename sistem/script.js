@@ -116,18 +116,18 @@ const videos = [
         type: "photo",
         id: "19MTIPu3Ks3Yhq-L7JHtX2l8T_EV4UMRM",
         number: "11",
-        title: "Olhares da mostra",
+        title: "O Desfile: Beleza e Identidade",
         category: "Melhores momentos",
-        description: "Olhares e emoções de quem viveu e fez parte desse dia."
+        description: "Estudantes desfilam com orgulho a estética, as cores e a identidade negra, mostrando que a nossa cultura merece ser vista e respeitada."
     },
 
     {
         type: "photo",
         id: "1QYLxn23ASe7V7SJZzFcOc6G_A6F3IXUv",
         number: "12",
-        title: "Quem fez acontecer",
+        title: "Jogo de Capoeira: Luta, Dança e Resistência",
         category: "Melhores momentos",
-        description: "Estudantes e equipe que, juntos, deram vida a cada detalhe do evento."
+        description: "Arte nascida da resistência do povo negro, a capoeira une movimento, música e ancestralidade na roda. Um jogo que conta história a cada golpe e a cada canto."
     },
 
     {
@@ -143,9 +143,9 @@ const videos = [
         type: "photo",
         id: "1RjhkfllZaknnj8K2gZ0mnaj2NlL9e9Os",
         number: "14",
-        title: "Memórias que ficam",
+        title: "Carimbó: Ritmo e Tradição",
         category: "Melhores momentos",
-        description: "Um dos melhores momentos da mostra, guardado para sempre na nossa memória."
+        description: "Ao som dos tambores, a dança do carimbó celebra as raízes afro-brasileiras e indígenas do Norte do país."
     },
 
     {
@@ -164,30 +164,16 @@ const videos = [
         title: "Telas dos Artistas",
         category: "Melhores momentos",
         description: "Telas que reúnem artistas negros de referência, reconhecendo suas contribuições para a arte, a cultura e a luta por respeito e identidade."
-    }
-
-    /* EXEMPLOS (copie o modelo, cole acima e apague a vírgula sobrando):
-
-    {
-        type: "file",
-        src: "sistem/videos/bastidores.mp4",
-        thumb: "sistem/image/bastidores.jpeg",
-        number: "09",
-        title: "Bastidores da mostra",
-        category: "Bastidores",
-        description: "Os preparativos antes da apresentação."
     },
 
     {
-        type: "drive",
-        id: "ID_DO_ARQUIVO",
-        thumb: "sistem/image/capa-drive.jpg",
-        number: "10",
-        title: "Vídeo do Drive",
-        category: "Momentos",
-        description: "Descrição do vídeo."
+        type: "photo",
+        id: "1W6R-ofjmZziM-v_NxDHL7hcxxQ-OWmyN",
+        number: "17",
+        title: "O Desfile: Beleza e Identidade",
+        category: "Melhores momentos",
+        description: "Um momento que homenageia a história e a beleza negra"
     }
-    */
 
 ];
 
