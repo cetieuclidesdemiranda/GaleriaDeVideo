@@ -165,6 +165,15 @@ const videos = [
         title: "Telas dos Artistas",
         category: "Melhores momentos",
         description: "Telas que reúnem artistas negros de referência, reconhecendo suas contribuições para a arte, a cultura e a luta por respeito e identidade."
+    },
+
+      {
+        type: "photo",
+        id: "1W6R-ofjmZziM-v_NxDHL7hcxxQ-OWmyN",
+        number: "17",
+        title: "O Desfile: Beleza e Identidade",
+        category: "Melhores momentos",
+        description: "Um momento que homenageia a história e a beleza negra"
     }
 
     /* EXEMPLOS (copie o modelo, cole acima e apague a vírgula sobrando):
