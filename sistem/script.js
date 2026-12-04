@@ -116,18 +116,18 @@ const videos = [
         type: "photo",
         id: "19MTIPu3Ks3Yhq-L7JHtX2l8T_EV4UMRM",
         number: "11",
-        title: "O Desfile: Beleza e Identidade",
+        title: "Olhares da mostra",
         category: "Melhores momentos",
-        description: "Estudantes desfilam com orgulho a estética, as cores e a identidade negra, mostrando que a nossa cultura merece ser vista e respeitada."
+        description: "Olhares e emoções de quem viveu e fez parte desse dia."
     },
 
     {
         type: "photo",
         id: "1QYLxn23ASe7V7SJZzFcOc6G_A6F3IXUv",
         number: "12",
-        title: "Jogo de Capoeira: Luta, Dança e Resistência",
+        title: "Quem fez acontecer",
         category: "Melhores momentos",
-        description: "Arte nascida da resistência do povo negro, a capoeira une movimento, música e ancestralidade na roda. Um jogo que conta história a cada golpe e a cada canto"
+        description: "Estudantes e equipe que, juntos, deram vida a cada detalhe do evento."
     },
 
     {
@@ -143,11 +143,10 @@ const videos = [
         type: "photo",
         id: "1RjhkfllZaknnj8K2gZ0mnaj2NlL9e9Os",
         number: "14",
-        title: "Carimbó: Ritmo e Tradição",
+        title: "Memórias que ficam",
         category: "Melhores momentos",
-        description: "Ao som dos tambores, a dança do carimbó celebra as raízes afro-brasileiras e indígenas do Norte do país."
+        description: "Um dos melhores momentos da mostra, guardado para sempre na nossa memória."
     },
-
 
     {
         type: "photo",
@@ -165,15 +164,6 @@ const videos = [
         title: "Telas dos Artistas",
         category: "Melhores momentos",
         description: "Telas que reúnem artistas negros de referência, reconhecendo suas contribuições para a arte, a cultura e a luta por respeito e identidade."
-    },
-    
-    {
-        type: "photo",
-        id: "1W6R-ofjmZziM-v_NxDHL7hcxxQ-OWmyN",
-        number: "17",
-        title: "O Desfile: Beleza e Identidade",
-        category: "Melhores momentos",
-        description: "Um momento que homenageia a história e a beleza negra"
     }
 
     /* EXEMPLOS (copie o modelo, cole acima e apague a vírgula sobrando):
