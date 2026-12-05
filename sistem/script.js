@@ -26,7 +26,7 @@ const videos = [
         type: "youtube",
         id: "x0p6Vq-gYq0",
         number: "01",
-        title: "Uma Pequena Mostra do Desfile - CETI José Euclides de Miranda",
+        title: "Uma Pequena Mostra do Carimbo - CETI José Euclides de Miranda",
         category: "Apresentações",
         description: "Porque nossas raízes contam histórias, nossa cultura expressa resistência e nossa identidade merece respeito!"
     },
@@ -173,6 +173,68 @@ const videos = [
         title: "O Desfile: Beleza e Identidade",
         category: "Melhores momentos",
         description: "Um momento que homenageia a história e a beleza negra"
+    },
+        {
+        type: "photo",
+        id: "1S8PYCCnXp3KLGPPLAATPWv3JqbpA0NMM",
+        number: "18",
+        title: "O Desfile: Elegância e Orgulho",
+        category: "Melhores momentos",
+        description: "Estudantes desfilam com atitude e confiança, mostrando a beleza e a força da cultura negra na passarela."
+    },
+
+    {
+        type: "photo",
+        id: "1YQuAXppKCBl3EmAO5ZXNMZJaH_zrFw5X",
+        number: "19",
+        title: "Um Olhar no Palco",
+        category: "Melhores momentos",
+        description: "Aluno do 3º ano do ensino médio percorre o palco enquanto um colega canta, em um momento de emoção e despedida."
+    },
+
+    {
+        type: "photo",
+        id: "1Z0MBcRDl4FIHWyfl-jTqTO8SKVp0Gj75",
+        number: "20",
+        title: "Capoeira: Ginga e Ancestralidade",
+        category: "Melhores momentos",
+        description: "Na roda de capoeira, o corpo vira expressão de luta, ritmo e memória. Um registro da força dessa tradição afro-brasileira."
+    },
+
+    {
+        type: "photo",
+        id: "1etJF8Keelpxwu6LvfR3KMKLkSPLUeeiJ",
+        number: "21",
+        title: "O Desfile: Identidade em Passarela",
+        category: "Melhores momentos",
+        description: "Cores, estilo e identidade se encontram no desfile, celebrando a diversidade e o orgulho de ser quem somos."
+    },
+
+    {
+        type: "photo",
+        id: "1Q2uh5Xw_YZNEGmwqaCndmaCvbOJfzRjz",
+        number: "22",
+        title: "O Desfile: Orgulho em Cada Passo",
+        category: "Melhores momentos",
+        description: "Cada passo no desfile carrega histórias, raízes e o orgulho de uma identidade que merece ser vista e respeitada."
+    },
+
+    {
+        type: "photo",
+        id: "1I5UbbOTRaXVMdkL7dmMN7mWd19zRgNuk",
+        number: "23",
+        title: "Teatro: Vozes Contra o Preconceito",
+        category: "Melhores momentos",
+        description: "Encenação inspirada em uma cena de filme que denuncia o racismo e a desumanização, lembrando que a dignidade do povo negro não se negocia."
+    },
+
+    {
+        type: "photo",
+        id: "1Wv4TtOF3L7HaLz6FAy8nuX5t4_hi8tor",
+        number: "24",
+        title: "O Desfile: Beleza que Resiste",
+        category: "Melhores momentos",
+        description: "Um momento do desfile que exalta a beleza negra e a força de quem resiste e se orgulha de suas origens."
     }
 
 ];
