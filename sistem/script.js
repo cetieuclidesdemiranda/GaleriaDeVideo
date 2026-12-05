@@ -235,6 +235,59 @@ const videos = [
         title: "O Desfile: Beleza que Resiste",
         category: "Melhores momentos",
         description: "Um momento do desfile que exalta a beleza negra e a força de quem resiste e se orgulha de suas origens."
+    },
+        {
+        type: "drive",
+        id: "1dKGYzosDnzkfUlXWM86SkE7Aah1jevy6",
+        number: "25",
+        title: "Antes da Passarela",
+        category: "Bastidores",
+        description: "Nos bastidores, os estudantes se preparam para o desfile entre ajustes, nervosismo e muita expectativa para entrar em cena."
+    },
+
+    {
+        type: "drive",
+        id: "1aisKJo_-4boBocCHubmx-uZjxSLDqmvi",
+        number: "26",
+        title: "Pequeno Grande Destaque",
+        category: "Bastidores",
+        description: "Uma criança levando alegria e orgulho para a passarela."
+    },
+
+    {
+        type: "drive",
+        id: "1xuqWKuHCmfkLOkor1Hj2rIP6A2uCLWR-",
+        number: "27",
+        title: "Teatro: Cada Fala no Tempo",
+        category: "Bastidores",
+        description: "O professor orienta os alunos e explica como cada fala deve entrar no momento certo para a cena funcionar."
+    },
+
+    {
+        type: "drive",
+        id: "1mbYhm4Oxtm4cCva_58iAfRKi2o8ibWKo",
+        number: "28",
+        title: "Teatro: Entrando no Personagem",
+        category: "Bastidores",
+        description: "Em ensaio, o aluno apresenta a sua parte e mergulha no personagem, buscando a emoção que a cena pede."
+    },
+
+    {
+        type: "drive",
+        id: "1yoNUk6_LMwGxOyE8UhUD8yBZ9V_p9qzs",
+        number: "29",
+        title: "Capoeira: Antes da Edição",
+        category: "Bastidores",
+        description: "Registro bruto da capoeira, antes da edição feita para ser exibida no telão durante o evento."
+    },
+
+    {
+        type: "drive",
+        id: "1yEVtI2kYT95Ao5-5n-mPMSQ74NMbXLLd",
+        number: "30",
+        title: "Capoeira: Nos Bastidores",
+        category: "Bastidores",
+        description: "Mais um momento dos bastidores da capoeira, com a preparação e a energia que antecederam a apresentação."
     }
 
 ];
